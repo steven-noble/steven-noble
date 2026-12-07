@@ -1,80 +1,75 @@
 # Steven Noble
 
-**Fractional CTO · Helping early-stage products go from idea to scalable reality**
+**Senior Software Developer · Technical Leadership · Product Engineering**
 
-London, UK · https://stevennoble.co.uk · Available for engagements
-
----
-
-I work with founders to turn product ideas into well-structured, scalable systems — and to make sure engineering actually delivers against the business.
-
-Most early-stage teams don’t need a full-time CTO. They need someone who can step in, make the right technical decisions early, and build enough structure so things don’t fall apart later.
-
-That’s where I come in.
-
-I combine hands-on engineering experience with technical leadership, so I can move between writing code, shaping architecture, and guiding teams without friction.
+London, UK · https://stevennoble.co.uk
 
 ---
 
-## What I actually do
+I'm an experienced web developer specialising in frontend engineering, full-stack development and building digital products.
 
-I tend to get involved at the messy middle, where product ambition, technical reality, and time constraints collide.
+My background spans frontend engineering, UI architecture and technical leadership. I enjoy getting into the details of how things work, building well-structured software and solving the problems that make products better.
 
-**0 → 1 and MVP builds**  
-Helping founders go from concept to working product, making pragmatic decisions on stack, scope, and trade-offs so things ship quickly without creating long-term problems.
-
-**Stabilising and scaling products**  
-Untangling rushed builds, improving architecture, and introducing the right level of structure so teams can move faster, not slower.
-
-**Technical direction**  
-Setting a clear technical path. Choosing tools, defining standards, and avoiding over-engineering while keeping future growth in mind.
-
-**Bridging product and engineering**  
-Translating product ideas into realistic plans. Helping teams prioritise properly and ship meaningful progress instead of busywork.
-
-**Raising the bar**  
-Introducing better practices around code quality, testing, documentation, and reviews — at the right time, not all at once.
+I've worked across established businesses and early-stage startups, contributing everything from hands-on development and technical implementation through to architecture, product direction and engineering strategy.
 
 ---
 
-## How I work
+## What I work with
 
-I’m not just advising from the sidelines.
+**Frontend engineering**
 
-I embed directly with teams, contribute to codebases where needed, and stay close to the actual work. The goal is always to leave things in a better state than I found them — clearer, more maintainable, and easier to build on.
+React, Next.js, TypeScript, JavaScript, responsive interfaces, component architecture and design systems.
 
-I’m most effective in small, fast-moving teams where decisions matter and momentum is everything.
+**Backend development**
+
+Node.js, APIs, database design, data modelling and application architecture.
+
+**UI and product development**
+
+Translating designs into production-ready interfaces, working with Figma, building reusable components and delivering accessible, performant experiences.
+
+**Engineering practices**
+
+Testing, code quality, CI/CD, documentation, code reviews and maintainable development workflows.
+
+**Technical leadership**
+
+Architecture decisions, technical strategy, product planning and helping engineering teams make better decisions without introducing unnecessary complexity.
+
+---
+
+## Beyond the code
+
+Alongside my development career, I've worked in fractional CTO and technical leadership roles with early-stage companies.
+
+This has given me experience beyond individual implementation, including shaping product direction, evaluating technical approaches, establishing engineering practices and helping founders navigate the challenges of building software businesses.
+
+I bring that broader perspective into my development work, understanding not just how to build something, but why it needs to be built that way.
+
+I'm comfortable working independently or as part of a team, taking ownership of technical problems and seeing things through to delivery.
 
 ---
 
 ## Background
 
-Before focusing on CTO-level work, I spent over a decade building on the web — from UI development through to full-stack systems.
+I have a BA (Hons) in Graphic Design and nearly two decades of experience working across the web.
 
-That background means I don’t just make decisions — I understand the trade-offs behind them.
-
-- Frontend: React, Next.js, TypeScript, design systems  
-- Backend: Node.js, APIs, data modelling  
-- Systems: architecture, scaling, performance  
-- Tooling: CI/CD, testing, component systems  
-- Process: delivery, prioritisation, engineering culture  
+My design background gives me a particular interest in the intersection of engineering and user experience, while my technical leadership experience helps me approach development with a wider understanding of products and businesses.
 
 ---
 
 ## This repository
 
-The projects below reflect different stages of my career — from hands-on engineering work to more recent system design and product-focused builds.
+My repositories reflect different stages of my career, from hands-on development and experimentation through to more recent product builds and technical projects.
 
-I don’t code full-time anymore, but I stay close enough to the work to make good decisions.
+I'm interested in building things properly, exploring new technologies and finding pragmatic solutions to interesting problems.
 
 ---
 
 ## Get in touch
 
-I take on a small number of engagements at a time.
+https://stevennoble.co.uk
 
-If you’re building something and want experienced technical input without hiring a full-time CTO, let’s talk.
+LinkedIn: https://www.linkedin.com/in/steven-noble-3700b918/
 
-https://stevennoble.co.uk  
-LinkedIn: https://www.linkedin.com/in/steven-noble-3700b918/  
 CodePen: https://codepen.io/steven-noble
